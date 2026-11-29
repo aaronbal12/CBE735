@@ -222,3 +222,19 @@ Don't move or rename a folder while its job is running. At about 3.5 min per ste
 - **FIRE:** the climbing image 04 is almost a stationary point. Its max force is 0.066 eV/A, its force along the path is 0.01-0.03, it sits at 0.94 eV, and the breaking O-H is 1.56 A.
   The rest of the band is tangled: in 05-06 the H went past its final site (O-H 3.3 A vs 2.99 in the FS), and 06-07 sit at 0.69 eV, above the FS (0.25).
 - TS check: `vib/TS_H2O_to_OH_bridge` is a vib job on FIRE's image 04 CONTCAR. Exactly one imaginary mode (an O-H stretch) confirms the TS at about 0.94 eV, even with the rest of the band untidy.
+
+## 9. Clean CI restarts from the regular NEB band (for the report)
+FIRE run 50182's image 04 isn't on this path. Its O moved off the top Rh to (0.405, 0.264), and the leaving H heads to a different site at (0.589, 0.231); later images hop to a third site.
+The real end state has O on the bridge at (0.322, 0.512) and H at (0.447, 0.105). So that image is a different saddle point, not the TS that connects the IS to the bridge state. Don't use it or `vib/TS_H2O_to_OH_bridge`.
+
+Both new runs start from the converged regular NEB band (`neb_IS_to_bridge/0X/POSCAR`, job 50077: peak 04 at 0.96 eV, even 0.43-0.47 A spacing).
+They use VTST optimizers with the step size capped, because the uncapped runs let images jump to other sites.
+
+| folder | optimizer | settings |
+|---|---|---|
+| `ci_IS_to_bridge_qm/` | quick-min | `IOPT = 3`, `MAXMOVE = 0.1`, `TIMESTEP = 0.05`, `POTIM = 0`, `IBRION = 3` |
+| `ci_IS_to_bridge_fire2/` | FIRE | `IOPT = 7`, `MAXMOVE = 0.1`, `TIMESTEP = 0.05`, `POTIM = 0`, `IBRION = 3` |
+
+Both: `LCLIMB = .TRUE.`, `EDIFFG = -0.02`, `NSW = 300`, 7 nodes. Use whichever converges first.
+Each step takes about 4-5 min, so 300 steps may hit the 24 h wall time. VASP writes CONTCAR every step, so just restart with the copy loop.
+After convergence, check that the climbing image's leaving H heads toward (0.447, 0.105), then run a vib job on it.
