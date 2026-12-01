@@ -249,3 +249,15 @@ After convergence, check that the climbing image's leaving H heads toward (0.447
 - `vib/TS_H2O_to_OH_ci`: vib on fire2's converged climbing image, to confirm one imaginary mode for the report.
 
 **Barrier for the report: H2O* -> OH* + H*, Ea = 0.94 eV** (CI-NEB, climbing image converged to 0.004 eV/A).
+
+## 10. Full-band convergence: `split/ci_IS_to_bridge_fire3/`
+fire2 never printed `reached required accuracy` because its tail (05-07) takes a detour. After the TS, the H hops through a top site and then an hcp site (about 1.5 A each)
+before reaching the FS fcc site at (0.447, 0.105), even though that site is only 0.85 A from the TS's H.
+fire3 straightens the tail:
+- `00/`, `08/`: same as fire2 (POSCAR + OUTCAR).
+- `01-04/`: fire2's converged CONTCARs (climbing image 04 at 0.944 eV, 0.004 eV/A).
+- `05-07/`: rebuilt from 04 to the FS at t = 1/4, 1/2, 3/4. The leaving H goes straight into its fcc site.
+  The OH's own H is placed along the interpolated O-H direction at 0.98 A; plain linear interpolation squeezed it to 0.84 A as the OH rotates.
+  The rebuilt images have breaking O-H 1.83 / 2.15 / 2.54 A and min Rh-H 1.66-1.75 A.
+- `INCAR`: same as fire2 (FIRE, `MAXMOVE = 0.1`, `TIMESTEP = 0.05`, `LCLIMB = .TRUE.`, `EDIFFG = -0.02`, `NSW = 300`).
+If the tail wanders back onto the detour, relax image 05 as its own ads job and split the NEB there (slide 36).
