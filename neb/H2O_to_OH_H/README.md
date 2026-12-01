@@ -238,3 +238,14 @@ They use VTST optimizers with the step size capped, because the uncapped runs le
 Both: `LCLIMB = .TRUE.`, `EDIFFG = -0.02`, `NSW = 300`, 7 nodes. Use whichever converges first.
 Each step takes about 4-5 min, so 300 steps may hit the 24 h wall time. VASP writes CONTCAR every step, so just restart with the copy loop.
 After convergence, check that the climbing image's leaving H heads toward (0.447, 0.105), then run a vib job on it.
+
+**Results (jobs 50765 qm, 50766 fire2, 300 steps each; neither printed `reached required accuracy`).**
+- **fire2: the climbing image converged.** Image 04 is at E0 = -195.6533 eV, **0.944 eV above the IS**, with max force 0.004 eV/A and force along the path 0.000. Images 01-03 are also below 0.02.
+  The breaking O-H is 1.64 A. Only the tail (05 0.038, 06 0.104, 07 0.053 eV/A) is left: after the TS, the H hops across 2-3 hollow sites (about 1.5 A each) to reach the FS fcc site at (0.447, 0.105).
+  Three images can't resolve those small diffusion hops, so VASP never prints `reached required accuracy`. That doesn't affect the scission TS.
+- **qm:** the band fell apart (the peak moved to 03, angle 92 degrees at 04, forces 0.03-0.13). Don't use it.
+- **vib on the old FIRE image 04 (`vib/TS_H2O_to_OH_bridge`, job 50763):** exactly one imaginary mode, **790i cm-1** (O-H scission). It's a true first-order saddle point at 0.943 eV, the same energy as fire2's climbing image.
+  So the earlier worry that it was "off path" was overstated: both FIRE runs reach the same 0.94 eV saddle point.
+- `vib/TS_H2O_to_OH_ci`: vib on fire2's converged climbing image, to confirm one imaginary mode for the report.
+
+**Barrier for the report: H2O* -> OH* + H*, Ea = 0.94 eV** (CI-NEB, climbing image converged to 0.004 eV/A).
