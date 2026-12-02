@@ -67143,3 +67143,497 @@
   </scstep>
   <scstep>
    <time name="diag">    4.42    4.45</time>
+   <time name="diis">   15.29   15.40</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.62   21.77</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03963707 </v>
+    <i name="Tr[quadrupol]">  -2680.56746432 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02685859 </i>
+    <i name="e_wo_entrp">   -195.80408642 </i>
+    <i name="e_0_energy">   -195.91547251 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.46</time>
+   <time name="diis">   14.36   14.46</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   20.69   20.83</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03957545 </v>
+    <i name="Tr[quadrupol]">  -2680.56751608 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02685742 </i>
+    <i name="e_wo_entrp">   -195.80409377 </i>
+    <i name="e_0_energy">   -195.91547559 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.32    4.35</time>
+   <time name="diis">   13.66   13.76</time>
+   <time name="orth">    0.34    0.35</time>
+   <time name="total">   19.88   20.03</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03955472 </v>
+    <i name="Tr[quadrupol]">  -2680.56728304 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02686016 </i>
+    <i name="e_wo_entrp">   -195.80409026 </i>
+    <i name="e_0_energy">   -195.91547521 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.37    4.39</time>
+   <time name="diis">   11.53   11.61</time>
+   <time name="orth">    0.34    0.35</time>
+   <time name="total">   17.81   17.94</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03959643 </v>
+    <i name="Tr[quadrupol]">  -2680.56704321 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02685861 </i>
+    <i name="e_wo_entrp">   -195.80408930 </i>
+    <i name="e_0_energy">   -195.91547396 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.40    4.42</time>
+   <time name="diis">    9.20    9.27</time>
+   <time name="orth">    0.34    0.35</time>
+   <time name="total">   14.09   14.19</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03964413 </v>
+    <i name="Tr[quadrupol]">  -2680.56678488 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="alphaZ">    370.26816629 </i>
+    <i name="ewald">  59778.33368013 </i>
+    <i name="hartreedc"> -77430.46525793 </i>
+    <i name="XCdc">   -431.39410701 </i>
+    <i name="pawpsdc">  21564.01680963 </i>
+    <i name="pawaedc"> -20511.43847269 </i>
+    <i name="eentropy">     -0.22276697 </i>
+    <i name="bandstr">   -635.56277024 </i>
+    <i name="atom">  17100.43785993 </i>
+    <i name="e_fr_energy">   -196.02685886 </i>
+    <i name="e_wo_entrp">   -195.80409189 </i>
+    <i name="e_0_energy">   -195.91547538 </i>
+   </energy>
+  </scstep>
+  <structure>
+   <crystal>
+    <varray name="basis" >
+     <v>       8.06101731       0.00000000       0.00000000 </v>
+     <v>       4.03050865       6.98104577       0.00000000 </v>
+     <v>       0.00000000       0.00000000      20.38786205 </v>
+    </varray>
+    <i name="volume">   1147.31329181 </i>
+    <varray name="rec_basis" >
+     <v>       0.12405382      -0.07162251       0.00000000 </v>
+     <v>       0.00000000       0.14324501       0.00000000 </v>
+     <v>       0.00000000       0.00000000       0.04904879 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.11111111       0.11111111       0.00000000 </v>
+    <v>       0.44444444       0.11111111       0.00000000 </v>
+    <v>       0.77777778       0.11111111       0.00000000 </v>
+    <v>       0.11111111       0.44444444       0.00000000 </v>
+    <v>       0.44444444       0.44444444       0.00000000 </v>
+    <v>       0.77777778       0.44444444       0.00000000 </v>
+    <v>       0.11111111       0.77777778       0.00000000 </v>
+    <v>       0.44444444       0.77777778       0.00000000 </v>
+    <v>       0.77777778       0.77777778       0.00000000 </v>
+    <v>       0.88888889       0.22222222       0.10760967 </v>
+    <v>       0.22222222       0.22222222       0.10760967 </v>
+    <v>       0.55555556       0.22222222       0.10760967 </v>
+    <v>       0.88888889       0.55555556       0.10760967 </v>
+    <v>       0.22222222       0.55555556       0.10760967 </v>
+    <v>       0.55555556       0.55555556       0.10760967 </v>
+    <v>       0.88888889       0.88888889       0.10760967 </v>
+    <v>       0.22222222       0.88888889       0.10760967 </v>
+    <v>       0.55555556       0.88888889       0.10760967 </v>
+    <v>       0.00000000       0.00000000       0.21521933 </v>
+    <v>       0.33333333       0.00000000       0.21521933 </v>
+    <v>       0.66666667       0.00000000       0.21521933 </v>
+    <v>       0.00000000       0.33333333       0.21521933 </v>
+    <v>       0.33333333       0.33333333       0.21521933 </v>
+    <v>       0.66666667       0.33333333       0.21521933 </v>
+    <v>       0.00000000       0.66666667       0.21521933 </v>
+    <v>       0.33333333       0.66666667       0.21521933 </v>
+    <v>       0.66666667       0.66666667       0.21521933 </v>
+    <v>       0.27932193       0.38287851       0.31050428 </v>
+    <v>       0.39679754       0.35696867       0.33339160 </v>
+    <v>       0.64286775       0.01303071       0.29240179 </v>
+   </varray>
+  </structure>
+  <varray name="forces" >
+   <v>      -0.05160908      -0.07054111       0.25546701 </v>
+   <v>       0.01969914       0.00957324       0.34640196 </v>
+   <v>       0.05601201      -0.07184902       0.27453366 </v>
+   <v>       0.07294632       0.01849230       0.33428861 </v>
+   <v>      -0.02365858       0.07315531       0.23437007 </v>
+   <v>      -0.04730241      -0.02123830       0.31020027 </v>
+   <v>       0.11212978      -0.07979819       0.13931481 </v>
+   <v>      -0.12710944      -0.02838744       0.20894894 </v>
+   <v>       0.05367166       0.05865979       0.33410168 </v>
+   <v>      -0.01590365       0.02090526      -0.03076933 </v>
+   <v>       0.15383225      -0.01998471       0.06187971 </v>
+   <v>      -0.10032137      -0.04762858      -0.03414216 </v>
+   <v>       0.01713088       0.02537469       0.03351116 </v>
+   <v>       0.00872418      -0.12095666       0.04883846 </v>
+   <v>       0.01700398      -0.01569796       0.10650942 </v>
+   <v>      -0.10167933       0.00913058      -0.10834936 </v>
+   <v>       0.03974409       0.03916040       0.09918224 </v>
+   <v>       0.07160043       0.05477624      -0.08202858 </v>
+   <v>       0.02936082       0.04044206      -0.34287581 </v>
+   <v>      -0.13337910      -0.15173209      -0.38411273 </v>
+   <v>      -0.00029923      -0.02737979       0.03783539 </v>
+   <v>      -0.18471158      -0.05328125      -0.44032651 </v>
+   <v>      -0.10986515       0.15623957       0.08659910 </v>
+   <v>       0.18452306       0.03740487      -0.43692393 </v>
+   <v>      -0.01924338       0.11316815      -0.35278086 </v>
+   <v>       0.09649539       0.14190872      -0.32304974 </v>
+   <v>      -0.04059378      -0.05018701      -0.35542973 </v>
+   <v>      -0.00259966       0.05888098      -0.01516033 </v>
+   <v>      -0.01858961      -0.02665821      -0.01670791 </v>
+   <v>       0.04399137      -0.07195184       0.01067449 </v>
+  </varray>
+  <energy>
+   <i name="e_fr_energy">   -196.02685886 </i>
+   <i name="e_wo_entrp">   -195.80409189 </i>
+   <i name="e_0_energy">   -195.91547538 </i>
+  </energy>
+  <time name="totalsc">  195.85  197.25</time>
+ </calculation>
+ <calculation>
+  <scstep>
+   <time name="dav">   23.17   23.32</time>
+   <time name="total">   24.73   24.89</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03966864 </v>
+    <i name="Tr[quadrupol]">  -2680.60048773 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="alphaZ">    370.26826187 </i>
+    <i name="ewald">  59779.01146620 </i>
+    <i name="hartreedc"> -77431.16025128 </i>
+    <i name="XCdc">   -431.39373172 </i>
+    <i name="pawpsdc">  21564.01569445 </i>
+    <i name="pawaedc"> -20511.43737176 </i>
+    <i name="eentropy">     -0.22278797 </i>
+    <i name="bandstr">   -635.54647033 </i>
+    <i name="atom">  17100.43785993 </i>
+    <i name="e_fr_energy">   -196.02733061 </i>
+    <i name="e_wo_entrp">   -195.80454263 </i>
+    <i name="e_0_energy">   -195.91593662 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.46</time>
+   <time name="diis">   15.19   15.30</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.52   21.67</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03907355 </v>
+    <i name="Tr[quadrupol]">  -2680.60654655 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02741438 </i>
+    <i name="e_wo_entrp">   -195.80461395 </i>
+    <i name="e_0_energy">   -195.91601417 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.45</time>
+   <time name="diis">   15.86   15.97</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   22.19   22.34</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.04143189 </v>
+    <i name="Tr[quadrupol]">  -2680.63135977 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02754854 </i>
+    <i name="e_wo_entrp">   -195.80489066 </i>
+    <i name="e_0_energy">   -195.91621960 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.44    4.46</time>
+   <time name="diis">   15.34   15.45</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.69   21.83</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03958323 </v>
+    <i name="Tr[quadrupol]">  -2680.62267111 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02741631 </i>
+    <i name="e_wo_entrp">   -195.80460116 </i>
+    <i name="e_0_energy">   -195.91600874 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.46</time>
+   <time name="diis">   15.39   15.49</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.72   21.87</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03974122 </v>
+    <i name="Tr[quadrupol]">  -2680.61729826 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02740794 </i>
+    <i name="e_wo_entrp">   -195.80463286 </i>
+    <i name="e_0_energy">   -195.91602040 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.46</time>
+   <time name="diis">   15.41   15.51</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.74   21.89</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03965480 </v>
+    <i name="Tr[quadrupol]">  -2680.61159295 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02741094 </i>
+    <i name="e_wo_entrp">   -195.80462231 </i>
+    <i name="e_0_energy">   -195.91601663 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.37    4.40</time>
+   <time name="diis">   14.47   14.57</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   19.33   19.46</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03963129 </v>
+    <i name="Tr[quadrupol]">  -2680.61131122 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="alphaZ">    370.49662449 </i>
+    <i name="ewald">  59779.01146620 </i>
+    <i name="hartreedc"> -77431.13644561 </i>
+    <i name="XCdc">   -431.39515794 </i>
+    <i name="pawpsdc">  21563.90752436 </i>
+    <i name="pawaedc"> -20511.32821019 </i>
+    <i name="eentropy">     -0.22278358 </i>
+    <i name="bandstr">   -635.79828772 </i>
+    <i name="atom">  17100.43785993 </i>
+    <i name="e_fr_energy">   -196.02741006 </i>
+    <i name="e_wo_entrp">   -195.80462648 </i>
+    <i name="e_0_energy">   -195.91601827 </i>
+   </energy>
+  </scstep>
+  <structure>
+   <crystal>
+    <varray name="basis" >
+     <v>       8.06101731       0.00000000       0.00000000 </v>
+     <v>       4.03050865       6.98104577       0.00000000 </v>
+     <v>       0.00000000       0.00000000      20.38786205 </v>
+    </varray>
+    <i name="volume">   1147.31329181 </i>
+    <varray name="rec_basis" >
+     <v>       0.12405382      -0.07162251       0.00000000 </v>
+     <v>       0.00000000       0.14324501       0.00000000 </v>
+     <v>       0.00000000       0.00000000       0.04904879 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.11111111       0.11111111       0.00000000 </v>
+    <v>       0.44444444       0.11111111       0.00000000 </v>
+    <v>       0.77777778       0.11111111       0.00000000 </v>
+    <v>       0.11111111       0.44444444       0.00000000 </v>
+    <v>       0.44444444       0.44444444       0.00000000 </v>
+    <v>       0.77777778       0.44444444       0.00000000 </v>
+    <v>       0.11111111       0.77777778       0.00000000 </v>
+    <v>       0.44444444       0.77777778       0.00000000 </v>
+    <v>       0.77777778       0.77777778       0.00000000 </v>
+    <v>       0.88888889       0.22222222       0.10760967 </v>
+    <v>       0.22222222       0.22222222       0.10760967 </v>
+    <v>       0.55555556       0.22222222       0.10760967 </v>
+    <v>       0.88888889       0.55555556       0.10760967 </v>
+    <v>       0.22222222       0.55555556       0.10760967 </v>
+    <v>       0.55555556       0.55555556       0.10760967 </v>
+    <v>       0.88888889       0.88888889       0.10760967 </v>
+    <v>       0.22222222       0.88888889       0.10760967 </v>
+    <v>       0.55555556       0.88888889       0.10760967 </v>
+    <v>       0.00000000       0.00000000       0.21521933 </v>
+    <v>       0.33333333       0.00000000       0.21521933 </v>
+    <v>       0.66666667       0.00000000       0.21521933 </v>
+    <v>       0.00000000       0.33333333       0.21521933 </v>
+    <v>       0.33333333       0.33333333       0.21521933 </v>
+    <v>       0.66666667       0.33333333       0.21521933 </v>
+    <v>       0.00000000       0.66666667       0.21521933 </v>
+    <v>       0.33333333       0.66666667       0.21521933 </v>
+    <v>       0.66666667       0.66666667       0.21521933 </v>
+    <v>       0.27907159       0.38327809       0.31048103 </v>
+    <v>       0.39682069       0.35676471       0.33333421 </v>
+    <v>       0.64334126       0.01257435       0.29243154 </v>
+   </varray>
+  </structure>
+  <varray name="forces" >
+   <v>      -0.05156855      -0.07058588       0.25552920 </v>
+   <v>       0.01955174       0.00954453       0.34623322 </v>
+   <v>       0.05621282      -0.07194635       0.27424010 </v>
+   <v>       0.07295501       0.01816449       0.33447351 </v>
+   <v>      -0.02353996       0.07345770       0.23437406 </v>
+   <v>      -0.04755364      -0.02133909       0.31061516 </v>
+   <v>       0.11157294      -0.07979516       0.14031702 </v>
+   <v>      -0.12713210      -0.02856303       0.20904856 </v>
+   <v>       0.05349806       0.05875074       0.33417658 </v>
+   <v>      -0.01598790       0.02084216      -0.03090185 </v>
+   <v>       0.15427345      -0.02020216       0.06252952 </v>
+   <v>      -0.10038499      -0.04723994      -0.03324796 </v>
+   <v>       0.01697754       0.02531259       0.03306188 </v>
+   <v>       0.00934483      -0.12084239       0.04706232 </v>
+   <v>       0.01703217      -0.01574877       0.10629494 </v>
+   <v>      -0.10214677       0.00952146      -0.10867364 </v>
+   <v>       0.04001342       0.03923408       0.09954096 </v>
+   <v>       0.07147067       0.05503935      -0.08185081 </v>
+   <v>       0.02956673       0.04081242      -0.34270277 </v>
+   <v>      -0.13307134      -0.15146881      -0.38532884 </v>
+   <v>       0.00035371      -0.02861455       0.04205460 </v>
+   <v>      -0.18454112      -0.05376499      -0.43994603 </v>
+   <v>      -0.11357867       0.15632324       0.08296031 </v>
+   <v>       0.18438995       0.03723564      -0.43780944 </v>
+   <v>      -0.01897428       0.11321685      -0.35157431 </v>
+   <v>       0.09657195       0.14171064      -0.32218241 </v>
+   <v>      -0.04095394      -0.05032941      -0.35517979 </v>
+   <v>       0.01192536       0.05538598      -0.01200708 </v>
+   <v>      -0.02986165      -0.02328386      -0.01804034 </v>
+   <v>       0.04358454      -0.07082748       0.00693335 </v>
+  </varray>
+  <energy>
+   <i name="e_fr_energy">   -196.02741006 </i>
+   <i name="e_wo_entrp">   -195.80462648 </i>
+   <i name="e_0_energy">   -195.91601827 </i>
+  </energy>
+  <time name="totalsc">  165.13  166.23</time>
+ </calculation>
+ <calculation>
+  <scstep>
+   <time name="dav">   23.15   23.31</time>
+   <time name="total">   24.71   24.88</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03971646 </v>
+    <i name="Tr[quadrupol]">  -2680.66008222 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="alphaZ">    370.49740205 </i>
+    <i name="ewald">  59779.97710287 </i>
+    <i name="hartreedc"> -77432.09639818 </i>
+    <i name="XCdc">   -431.39362084 </i>
+    <i name="pawpsdc">  21563.89353768 </i>
+    <i name="pawaedc"> -20511.31418150 </i>
+    <i name="eentropy">     -0.22280899 </i>
+    <i name="bandstr">   -635.80685807 </i>
+    <i name="atom">  17100.43785993 </i>
+    <i name="e_fr_energy">   -196.02796505 </i>
+    <i name="e_wo_entrp">   -195.80515606 </i>
+    <i name="e_0_energy">   -195.91656055 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.46</time>
+   <time name="diis">   15.21   15.31</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.54   21.68</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03954490 </v>
+    <i name="Tr[quadrupol]">  -2680.65978285 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02809842 </i>
+    <i name="e_wo_entrp">   -195.80531602 </i>
+    <i name="e_0_energy">   -195.91670722 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.46</time>
+   <time name="diis">   15.39   15.51</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   21.75   21.91</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.04042934 </v>
+    <i name="Tr[quadrupol]">  -2680.67202617 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02812295 </i>
+    <i name="e_wo_entrp">   -195.80533021 </i>
+    <i name="e_0_energy">   -195.91672658 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.42    4.45</time>
+   <time name="diis">   15.91   16.02</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   22.23   22.38</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000       0.03829664 </v>
+    <i name="Tr[quadrupol]">  -2680.66419439 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.02818258 </i>
+    <i name="e_wo_entrp">   -195.80527657 </i>
+    <i name="e_0_energy">   -195.91672958 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.43    4.45</time>
