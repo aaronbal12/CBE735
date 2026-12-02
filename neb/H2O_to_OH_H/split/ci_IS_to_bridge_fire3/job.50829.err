@@ -1,0 +1,27 @@
+forrtl: Stale file handle
+forrtl: severe (38): error during write, unit 8, file /home/apbal/work/proj/neb/H2O_to_OH_H/split/ci_IS_to_bridge_fire3/06/OUTCAR
+Image              PC                Routine            Line        Source             
+vasp_std           0000000001CD9078  Unknown               Unknown  Unknown
+vasp_std           00000000004D968F  Unknown               Unknown  Unknown
+vasp_std           00000000011A646B  Unknown               Unknown  Unknown
+vasp_std           0000000001C8541E  Unknown               Unknown  Unknown
+vasp_std           0000000001C73A2B  Unknown               Unknown  Unknown
+vasp_std           0000000001C46A19  Unknown               Unknown  Unknown
+vasp_std           000000000040B67D  Unknown               Unknown  Unknown
+libc.so.6          00007F7BD522A610  Unknown               Unknown  Unknown
+libc.so.6          00007F7BD522A6C0  __libc_start_main     Unknown  Unknown
+vasp_std           000000000040B595  Unknown               Unknown  Unknown
+forrtl: severe (28): CLOSE error, unit 6, file "Unknown"
+Image              PC                Routine            Line        Source             
+vasp_std           0000000001C9CAEE  Unknown               Unknown  Unknown
+vasp_std           0000000001C9DB66  Unknown               Unknown  Unknown
+vasp_std           0000000001CD9078  Unknown               Unknown  Unknown
+vasp_std           00000000004D968F  Unknown               Unknown  Unknown
+vasp_std           00000000011A646B  Unknown               Unknown  Unknown
+vasp_std           0000000001C8541E  Unknown               Unknown  Unknown
+vasp_std           0000000001C73A2B  Unknown               Unknown  Unknown
+vasp_std           0000000001C46A19  Unknown               Unknown  Unknown
+vasp_std           000000000040B67D  Unknown               Unknown  Unknown
+libc.so.6          00007F7BD522A610  Unknown               Unknown  Unknown
+libc.so.6          00007F7BD522A6C0  __libc_start_main     Unknown  Unknown
+vasp_std           000000000040B595  Unknown               Unknown  Unknown
