@@ -76996,3 +76996,47 @@
    </energy>
   </scstep>
   <scstep>
+   <time name="diag">    4.30    4.33</time>
+   <time name="diis">    9.38    9.46</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   15.58   15.70</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000      -0.06251267 </v>
+    <i name="Tr[quadrupol]">  -2739.13971073 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="e_fr_energy">   -196.32465202 </i>
+    <i name="e_wo_entrp">   -196.10505389 </i>
+    <i name="e_0_energy">   -196.21485295 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    4.38    4.42</time>
+   <time name="diis">    9.03    9.10</time>
+   <time name="orth">    0.34    0.34</time>
+   <time name="total">   13.90   14.01</time>
+   <dipole>
+    <v name="dipole">      0.00000000       0.00000000      -0.06251838 </v>
+    <i name="Tr[quadrupol]">  -2739.13975013 </i>
+    <i name="Echarged">      0.00000000 </i>
+    <i name="Edipol_quadrupol">      0.00000000 </i>
+    <i name="Eion">      0.00000000 </i>
+   </dipole>
+   <energy>
+    <i name="alphaZ">    369.75740779 </i>
+    <i name="ewald">  60240.73750066 </i>
+    <i name="hartreedc"> -77909.76772983 </i>
+    <i name="XCdc">   -431.07959423 </i>
+    <i name="pawpsdc">  21594.55369006 </i>
+    <i name="pawaedc"> -20541.88688145 </i>
+    <i name="eentropy">     -0.21960023 </i>
+    <i name="bandstr">   -618.85730489 </i>
+    <i name="atom">  17100.43785993 </i>
+    <i name="e_fr_energy">   -196.32465219 </i>
+    <i name="e_wo_entrp">   -196.10505196 </i>
+    <i name="e_0_energy">   -196.21485207 </i>
+   </energy>
+  </scstep>
