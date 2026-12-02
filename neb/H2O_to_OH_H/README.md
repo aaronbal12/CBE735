@@ -261,3 +261,12 @@ fire3 straightens the tail:
   The rebuilt images have breaking O-H 1.83 / 2.15 / 2.54 A and min Rh-H 1.66-1.75 A.
 - `INCAR`: same as fire2 (FIRE, `MAXMOVE = 0.1`, `TIMESTEP = 0.05`, `LCLIMB = .TRUE.`, `EDIFFG = -0.02`, `NSW = 300`).
 If the tail wanders back onto the detour, relax image 05 as its own ads job and split the NEB there (slide 36).
+
+**fire3 result (job 50829, 278 steps, stopped by the 24 h limit, not converged).**
+- The TS holds. The climbing image moved to 03: **0.944 eV**, max force 0.0002 eV/A, breaking O-H 1.64 A, the same geometry as fire2's 04. Images 01-03 are all < 0.01.
+- The tail went back to the detour even though it started straight. So the detour is the real path, not an artifact: after the TS, the H drops into an **hcp site near (0.556, 0.889)** while the OH reaches the bridge.
+  Then it hops 1.55 A into the FS fcc site. Tail energies: 04 0.68, 05 0.50, 06 0.38, 07 0.39, FS 0.25 eV. The 06/07 bump is the hcp -> fcc hop barrier, and 07's force oscillates between 0.09 and 0.49.
+- `vib/TS_H2O_to_OH_ci` (job 50830, vib on fire2's climbing image): **exactly one imaginary mode, 490i cm-1**. The TS is confirmed at 0.944 eV.
+
+**For full convergence: split at the intermediate (slide 36).** `ads/OH_H_intermediate` relaxes fire3 image 06 (OH* bridge + H* hcp).
+Then: (a) a CI-NEB from the IS to that intermediate, which has the single scission barrier and should fully converge; (b) a short NEB for the H hcp -> fcc hop to the old FS.
