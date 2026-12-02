@@ -270,3 +270,20 @@ If the tail wanders back onto the detour, relax image 05 as its own ads job and 
 
 **For full convergence: split at the intermediate (slide 36).** `ads/OH_H_intermediate` relaxes fire3 image 06 (OH* bridge + H* hcp).
 Then: (a) a CI-NEB from the IS to that intermediate, which has the single scission barrier and should fully converge; (b) a short NEB for the H hcp -> fcc hop to the old FS.
+
+## 11. Split at the H* hcp intermediate (slide 36)
+`ads/OH_H_intermediate` (job 50915) converged in 31 steps (max force 0.015 eV/A): **OH* bridge + H* hcp, E0 = -196.3828 eV, +0.215 eV above the IS**.
+The H sits in the hcp site at (0.558, 0.887), and the O is on the bridge at (0.329, 0.503).
+That's 0.035 eV *below* OH* bridge + H* fcc (+0.250), so the H hcp -> fcc hop is slightly uphill.
+
+The full path is now three NEBs:
+
+| # | folder | step | images / nodes | status |
+|---|---|---|---|---|
+| 1 | `split/ci_IS_to_Hhcp/` | IS -> OH* bridge + H* hcp (scission TS, 0.944 eV) | 5 / 5 (80 cores) | new |
+| 2 | `split/neb_Hhcp_to_fcc/` | H* hcp -> fcc hop, OH* stays on the bridge | 3 / 3 (48 cores) | new |
+| 3 | `split/neb_bridge_to_fcc/` | OH* bridge -> fcc hop | 3 / 3 | done, 0.088 eV, 264i cm-1 |
+
+- NEB 1: 01-05 are fire3's CONTCARs (01-03 converged; the climbing image 03 is at 0.944 eV). 06 is the relaxed intermediate (POSCAR + OUTCAR). The tail energies 04 0.68 and 05 0.50 fall smoothly to 0.215.
+- NEB 2: 00 is the intermediate, 04 is `ads/OH_bridge_H` (the old FS of `neb_IS_to_bridge`). 01-03 are linear interpolation: only the H moves, a 1.52 A hop over a bridge site, min Rh-H 1.68-1.73 A.
+- Both INCARs are fire3's (FIRE, `MAXMOVE = 0.1`, `TIMESTEP = 0.05`, `LCLIMB = .TRUE.`, `EDIFFG = -0.02`, `NSW = 300`), with `IMAGES` changed. Run both at once.
